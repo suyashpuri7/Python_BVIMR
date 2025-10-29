@@ -1,0 +1,2 @@
+def get(): return [1,2,3], {"a":1}
+print(get())

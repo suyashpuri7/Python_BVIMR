@@ -1,0 +1,1 @@
+nums=list(map(int,"1 2 3 4".split())); print(nums)
